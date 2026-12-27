@@ -8,7 +8,7 @@ This repository contains the source code for my personal portfolio website, wher
 
 ## 🌐 Live Portfolio
 
-**Visit My Portfolio:** [Vishal Kushwah Portfolio](https://Vishal-kushwah2006.github.io/vishal-portfolio/)
+**Visit My Portfolio:** [Vishal Kushwah Portfolio](https://vishal-kushwah2006.github.io/Portolio_website/)
 
 ## 👨‍💻 About Me
 
